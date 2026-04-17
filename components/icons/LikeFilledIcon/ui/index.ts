@@ -1,0 +1,1 @@
+export { LikeFilledIcon } from './LikeFilledIcon';

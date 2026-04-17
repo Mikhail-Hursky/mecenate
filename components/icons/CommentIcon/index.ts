@@ -1,0 +1,1 @@
+export { CommentIcon } from './ui';
